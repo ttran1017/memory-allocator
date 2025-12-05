@@ -3,7 +3,7 @@
 #include "allocator/allocator.h"
 #include "string.h"
 
-#define STRING_LENGTH 100
+#define STRING_LENGTH 4095
 
 int32_t main(void)
 {
